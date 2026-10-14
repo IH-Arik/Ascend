@@ -1,5 +1,6 @@
 """FastAPI application entrypoint."""
 
+import common.session
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request, status
